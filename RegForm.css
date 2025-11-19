@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: yellow;
+    padding: 50px;
+}
+.Container{
+    padding: 3px;
+    background-color: beige;
+
+}
+input[type=text],
+input[type=date]{
+    display: inline-block;
+    border: none;
+    background: local;
+    margin: 5px 0 15px 0;
+    padding: 5px;
+}
+.next{
+     margin-left:350px ;
+     opacity: 0.6;
+}
+.next:hover{
+    opacity: 1;
+}

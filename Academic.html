@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <title>Student Registration Form</title>
+        <script src="RegForm.js"></script>
+        <link rel="stylesheet" href="RegForm.css">
+    </head>
+    <body>
+        <form name="f2">
+            <div class="container">
+                <fieldset>
+                    <legend>Qualification</legend>
+                    <input type="radio" name="q" checked>SSLC
+                    <input type="radio" name="q" checked>CBSE
+                    <input type="radio" name="q" checked>Others
+                </fieldset>
+                <br> <br>
+                 <input type="text" id="tm" placeholder="Total Marks"><br><br>
+                 <input type="text" id="Om" placeholder="Obtained Marks"><br><br>
+                 <input type="text" id="percent" placeholder="percentage"><br><br>
+                 <h4>Select Department</h4>
+                 <select>
+                    <option>Computer Science And Engineering</option>
+                    <option>Electronics & Communications</option>
+                    <option>Mechanical Engineering</option>
+                    <option>Civil Engineering</option>
+                 </select>
+                 <br><br>
+                 <input type="submit" value="submit" onclick="display()">
+            
+            </div>
+        </form>
+    </body>
+</html>
